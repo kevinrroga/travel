@@ -139,10 +139,13 @@ const CircularGallery = () => {
   };
 
   const rotateToIndex = (index: number) => {
-    // Calculate how many steps forward to reach the target index
+    // Calculate the shortest rotation path
     let diff = index - activeIndex;
-    if (diff < 0) {
-      // If negative, wrap around to go forward
+
+    // Normalize diff to be between -totalItems/2 and totalItems/2
+    if (diff > totalItems / 2) {
+      diff = diff - totalItems;
+    } else if (diff < -totalItems / 2) {
       diff = diff + totalItems;
     }
 
