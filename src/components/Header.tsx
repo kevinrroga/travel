@@ -146,9 +146,6 @@ const Header = () => {
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-4">
             <LanguageSwitcher />
-            <Button variant="default" size="lg">
-              {t.header.planTrip}
-            </Button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -215,13 +212,6 @@ const Header = () => {
                     )
                   )}
                   <LanguageSwitcher />
-                  <Button
-                    variant="default"
-                    size="default"
-                    className="mt-3 w-full"
-                  >
-                    {t.header.planTrip}
-                  </Button>
                 </nav>
               </div>
             </div>
